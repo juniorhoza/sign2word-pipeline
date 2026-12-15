@@ -1,0 +1,161 @@
+{
+  "test_accuracy": 0.7561,
+  "split": "by group (hand / recording burst)",
+  "best_epoch": 132,
+  "samples": 2501,
+  "duplicates_removed": 2501,
+  "labels": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T",
+    "U",
+    "V",
+    "W",
+    "X",
+    "Y",
+    "Z"
+  ],
+  "per_sign_test_accuracy": {
+    "0": 0.3,
+    "1": 1.0,
+    "2": 0.3,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 0.9,
+    "7": 0.8,
+    "8": 0.8,
+    "9": 1.0,
+    "A": 1.0,
+    "B": 1.0,
+    "C": 0.64,
+    "D": 1.0,
+    "E": 1.0,
+    "F": 0.8,
+    "G": 0.8,
+    "H": 0.74,
+    "I": 1.0,
+    "J": 0.75,
+    "K": 1.0,
+    "L": 1.0,
+    "M": 0.66,
+    "N": 0.625,
+    "O": 1.0,
+    "P": 1.0,
+    "Q": 0.767,
+    "R": 0.65,
+    "S": 0.46,
+    "T": 0.55,
+    "U": 0.42,
+    "V": 0.56,
+    "W": 0.0,
+    "X": 1.0,
+    "Y": 1.0,
+    "Z": 0.6
+  },
+  "top_mixups": [
+    {
+      "true": "S",
+      "predicted": "T",
+      "count": 27
+    },
+    {
+      "true": "U",
+      "predicted": "R",
+      "count": 23
+    },
+    {
+      "true": "V",
+      "predicted": "2",
+      "count": 22
+    },
+    {
+      "true": "W",
+      "predicted": "6",
+      "count": 18
+    },
+    {
+      "true": "M",
+      "predicted": "E",
+      "count": 11
+    },
+    {
+      "true": "J",
+      "predicted": "I",
+      "count": 10
+    },
+    {
+      "true": "C",
+      "predicted": "0",
+      "count": 9
+    },
+    {
+      "true": "H",
+      "predicted": "G",
+      "count": 9
+    },
+    {
+      "true": "T",
+      "predicted": "S",
+      "count": 8
+    },
+    {
+      "true": "2",
+      "predicted": "V",
+      "count": 7
+    },
+    {
+      "true": "C",
+      "predicted": "1",
+      "count": 7
+    },
+    {
+      "true": "0",
+      "predicted": "O",
+      "count": 5
+    },
+    {
+      "true": "6",
+      "predicted": "W",
+      "count": 5
+    },
+    {
+      "true": "R",
+      "predicted": "U",
+      "count": 5
+    },
+    {
+      "true": "H",
+      "predicted": "P",
+      "count": 4
+    }
+  ],
+  "exported_model": "trained on all data"
+}
