@@ -1,0 +1,7642 @@
+{
+  "words": 1991,
+  "clips": {
+    "test": 2029,
+    "train": 8287,
+    "val": 2021
+  },
+  "best_epoch": 150,
+  "val_accuracy": 0.1643,
+  "test_accuracy": 0.1498,
+  "test_top5": 0.3918,
+  "per_word_test": {
+    "cousin": {
+      "n": 3,
+      "acc": 0.0
+    },
+    "before": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "cool": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "thin": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "computer": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "take": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "who": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "accident": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "candy": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "give": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "short": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "thanksgiving": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "trade": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "call": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "catch": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "change": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "cold": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "convince": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "corn": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "environment": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "full": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "last": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "pizza": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "score": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "shirt": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "what": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "yes": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "apple": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "argue": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "bar": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "big": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "brother": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "champion": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "check": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "deaf": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "delay": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "leave": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "letter": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "like": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "play": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "soon": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "walk": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "why": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "woman": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "add": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "alone": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "animal": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "balance": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "black": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "blanket": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "cheat": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "cry": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "discuss": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "dive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dry": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "fish": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "good": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "graduate": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "interest": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "kiss": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "make": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "many": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "mean": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "move": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "order": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "perspective": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "pink": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "sandwich": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "secretary": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "sick": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "silly": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "snow": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "speech": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "tell": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "theory": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "toast": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "ugly": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "vomit": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "wait": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "want": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "wet": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "wife": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "work": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "write": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "year": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "yesterday": {
+      "n": 2,
+      "acc": 0.0
+    },
+    "africa": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ago": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "already": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "australia": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "awful": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "baby": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ball": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "balloon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "banana": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "barely": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bitter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bother": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bottom": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "buy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "can": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "careful": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "carrot": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "child": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "city": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "class": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "clean": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "correct": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "crash": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "decide": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "deep": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dirty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "disconnect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "drop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "escape": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "evidence": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "exchange": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "finish": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "first": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "follow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "form": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "girl": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "grammar": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "great": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "guilty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hair": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "history": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hope": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "how": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "husband": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "important": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "invest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lose": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "meat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "meet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "necklace": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "now": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "office": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "outside": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "party": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "past": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "possible": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "practice": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "president": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "problem": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pull": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "right": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "run": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "russia": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "same": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "school": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "scissors": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shock": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sign": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stay": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "today": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "town": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "train": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "travel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "visit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wednesday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "week": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "weekend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "again": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "all": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "allergy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "allow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "also": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "always": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "analyze": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "answer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "approve": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "arrive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "aunt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bake": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bark": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "beer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bite": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "blind": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "blue": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "boat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bottle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bring": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "brush": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cake": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cancel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "center": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cereal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "choice": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "choose": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "christmas": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "close": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cochlear implant": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "color": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "conflict": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "contact": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "contribute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cook": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cookie": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "copy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cough": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cut": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "deduct": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dentist": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dessert": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dinner": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "disappear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "discover": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dollar": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dress": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "east": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "encourage": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "end": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "enjoy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "equal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "europe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "expensive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "face": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "farm": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "feedback": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "feel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fight": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fly": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fox": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "get": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "god": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "group": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "happy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "heart": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "helicopter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "highway": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "humble": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ignore": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "in": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "information": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "internet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "iran": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "jealous": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "kill": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "kitchen": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "know": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "large": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "late": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lemon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "live": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "match": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "medicine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "microwave": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "miss": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "most": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "music": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "neighbor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "niece": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ok": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "one": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "opinion": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "police": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "postpone": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "potato": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "present": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "presentation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "purple": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "quick": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "quiet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "quit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rabbit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rehearse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "require": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ride": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rob": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sad": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "save": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "scared": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "secret": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "similar": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "slow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "small": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "special": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stink": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "straight": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "strawberry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stress": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "strong": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "student": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sugar": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "take turns": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "teacher": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tease": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "temperature": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "test": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thirsty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ticket": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tie": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "time": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "to": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tomato": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "transfer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tuesday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "until": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "up": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "vote": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "watch": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "we": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "weather": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "when": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wind": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "with": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "word": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wrong": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "yellow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "you": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "a lot": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "about": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "across": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "after": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "afternoon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "age": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "airplane": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "amputate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "angel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "angry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "apostrophe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "appear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "area": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "arm": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "art": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "asia": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ask": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "avoid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "awkward": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "back": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bald": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bath": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bathroom": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "beautiful": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "beginning": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "behind": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "belief": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "believe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "belt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "benefit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bicycle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bored": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "boss": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "both": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bread": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "business": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "but": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "calm": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "canada": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "caption": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "car": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "carry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "category": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cause": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "celebrate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "certificate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cheap": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cheese": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "children": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "chop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "circle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "clever": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "coach": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "coffee": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "college": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "comfortable": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "confront": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "confused": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "constitution": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "continue": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "conversation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cost": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "crazy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dad": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dance": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "deodorant": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "depend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "describe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "desert": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "destroy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "diamond": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "diaper": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "diarrhea": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dinosaur": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "divide": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "divorce": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "document": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "door": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "drive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "duck": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eagle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "easter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "educate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "egg": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "egypt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "event": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "excited": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "experience": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "expert": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "explain": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fail": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fancy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "father": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "feed": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "finally": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fix": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "flexible": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "flute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "food": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "forest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "freeze": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "friend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "friendly": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "frog": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "from": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fruit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fun": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "game": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gas": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "geography": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "germany": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "get up": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "giraffe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "give up": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "glass": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "goal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "golf": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "grandmother": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "greece": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "green": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "guess": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gum": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hawaii": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "here": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "herself": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "home": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hospital": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hour": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hurry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ice cream": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "image": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "impossible": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "independent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "insurance": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "investigate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "invite": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "involve": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "island": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "jacket": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "japan": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "jesus": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "keep": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "knife": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lazy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lecture": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lie": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "limit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "linguistics": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lobster": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lonely": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lucky": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "march": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "marry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "maximum": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mechanic": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "memorize": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "middle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mom": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "moon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "motorcycle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "much": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "must": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "my": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "napkin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "need": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nervous": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "never": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "none": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "north": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nose": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nurse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "obsess": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "off": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "often": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "old": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "only": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "open": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pass": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "patient": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pay": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "peaceful": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "people": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pepper": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "perfect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "person": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "plan": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "please": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "plus": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "power": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "prepare": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "private": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "procrastinate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "professional": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "project": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "punish": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "push": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "put": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "puzzled": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "queen": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "quote": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rake": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "really": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "reason": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "red": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "religion": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "remember": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "remove": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "represent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "research": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "respect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "restaurant": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "result": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "retire": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "review": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rich": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rock": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rude": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rule": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "saturday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "say": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sell": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sentence": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "service": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "share": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shrimp": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "siren": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "smile": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "soap": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "soda": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "some": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sorry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sound": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sour": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spirit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "squirrel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "star": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stare": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "steal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "store": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "strange": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "straw": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "structure": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "suggest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "summer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "surgery": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "suspect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tea": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "teach": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thank you": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "themselves": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "think": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "third": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "three": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "throw": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "topic": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tournament": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "translate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "turkey": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "uncle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "understand": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "university": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "vegetable": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "vocabulary": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "volunteer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "weak": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "win": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "without": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wolf": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wrap": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "able": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "action": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "actor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "adapt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "adopt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "advantage": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "affect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "agree": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "agreement": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "aid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "america": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "angle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "another": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "apartment": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "april": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "arrest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "attract": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "auction": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "audience": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "baseball": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "basement": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "become": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bee": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "behavior": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bell": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "below": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "between": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "biology": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "birth": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "birthday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "blame": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "body": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "book": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "borrow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bowl": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bright": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bully": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bush": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "butter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "candle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "catholic": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ceiling": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "chase": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "chemistry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "choir": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cigarette": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "clear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "coat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "coconut": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "comb": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "come": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "community": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "compromise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "congress": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "connect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "conquer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "construct": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "consume": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "control": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "couch": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "crab": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cracker": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cup": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "curriculum": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "curse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dangerous": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "degree": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "demonstrate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "desk": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "diabetes": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dictionary": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dime": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "diploma": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "discipline": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "disgust": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dismiss": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "disturb": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "don't want": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dorm": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dormitory": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "double": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "doubt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "draw": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dream": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "due": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dull": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "duty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dye": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "early": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "earn": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "earring": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "earth": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "easy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eight": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eighteen": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "elevator": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "email": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "embarrass": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "emotion": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "energy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "erase": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eraser": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "evaluate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "exact": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "expect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "experiment": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eye": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fact": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fake": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "famous": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "few": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fishing": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "flag": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "flirt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "floor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fold": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "forever": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "french fries": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "friday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gamble": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "general": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "german": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "goat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gorilla": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gray": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gymnastics": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hammer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "happen": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hard": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "head": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "health": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "high school": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "his": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "honor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hungry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "illegal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "impact": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "infection": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "insect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "inspect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "inspire": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "instead": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "institute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "interesting": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "introduce": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "jail": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "jewelry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "joke": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "judge": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "jump": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "june": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "key": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "keyboard": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "kick": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "kindergarten": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "land": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "laptop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "last year": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "leaf": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lesson": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lift": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lightning": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "line": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lion": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lip": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lock": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "long": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "loud": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lousy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "machine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mad": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mainstream": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "major": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "meeting": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "monday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "money": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "morning": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "motivate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "multiply": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "myself": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "name": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "neck": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "network": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "neutral": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nice": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nineteen": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "noon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "notice": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "obtain": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "odd": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "offer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "on": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "operate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "other": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "over": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "owe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "parade": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "path": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "phrase": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "physician": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "physics": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "picture": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pneumonia": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "policy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "polite": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "politics": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "poor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "positive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pound": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "poverty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pray": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "precipitation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "predict": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "price": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "print": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "printer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "prison": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "program": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "protect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "provide": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "psychology": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "publish": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pumpkin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "purpose": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "put off": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "question": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "race": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "radio": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "read": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "recover": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "refuse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "reject": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "relief": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "revenge": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ring": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "river": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "robot": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "role": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "roommate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rooster": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rose": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rubber": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rush": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "salad": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "scientist": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "screwdriver": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sculpture": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "second": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "seem": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "senate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "senior": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "separate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "seven": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "she": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shoes": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "should": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "silver": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "simple": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "single": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "situation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "six": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sixteen": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "size": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sketch": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "skin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "skinny": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "slave": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sleep": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "slip": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "snob": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "solid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sore throat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "soup": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spain": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "specific": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spell": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spider": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spring": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sprint": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stadium": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stairs": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "steel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "street": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "strict": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "subtract": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sun": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "support": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "surface": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "surprise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sweater": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "swimming": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "table": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tale": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "taste": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "team": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "technology": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "telephone": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "temple": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tender": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tennis": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "terrible": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "text": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thailand": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "therapy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "there": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thousand": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tissue": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "toilet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tooth": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "top": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tough": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "traffic": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tree": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "triangle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "truck": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "trust": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "twin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "two": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "umbrella": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "unique": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "vlog": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wake up": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wallet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wander": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wash": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "way": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "whale": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "which": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "while": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wide": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "willing": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "window": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "winter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "witness": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wonderful": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wood": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "world": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "worm": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "worse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wristwatch": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "a": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "abdomen": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "above": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "accent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "accountant": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "act": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "active": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "activity": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "address": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "adjust": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "admire": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "admit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "afraid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "against": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "aim": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "alarm": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "algebra": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "alligator": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "almost": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "amazing": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "anniversary": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "any": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "apart": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "appetite": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "appreciate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "approach": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "appropriate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "archery": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "army": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "around": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "artist": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "assist": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "assistant": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "attend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "authority": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "average": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "awake": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "b": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "beg": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "berry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "beside": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "best": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "blend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "blood": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "blow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bone": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "boxing": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "brave": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "break": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "breakfast": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "brief": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "broke": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "buffalo": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bug": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bull": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bus": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "busy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "butterfly": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "button": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bye": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cabinet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "calculator": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "calculus": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "camp": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "camping": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "candidate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "caterpillar": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "chapter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "chemical": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cherry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "chicken": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "classroom": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "climb": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "closet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "clothes": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "clown": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "clueless": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "clumsy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "command": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "comment": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "committee": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "common": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "common sense": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "commute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "complete": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "concept": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "concern": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "consider": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "contest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "convert": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "corner": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "counsel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "court": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cover": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "crave": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "d": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "daily": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "danger": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dead": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "death": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "december": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "defend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "deposit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "depressed": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "design": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "difficult": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dig": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dirt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "discount": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "disgusted": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dizzy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dolphin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "done": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "drama": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dvd": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "e": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "earthquake": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "economy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "education": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "electrician": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "electricity": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "empty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "engage": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "engineer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "english": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "enormous": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "enough": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "envelope": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "every": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "every monday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "every tuesday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "exaggerate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "except": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "excuse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "exercise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eyes": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "f": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fall in love": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "favorite": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "february": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "federal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "festival": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "final": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "five": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "for": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "forgive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "former": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "four": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "french": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "funeral": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "funny": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "g": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gang": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "geometry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "girlfriend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gone": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "goodbye": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "graduation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "grass": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "grateful": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "guide": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gun": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "h": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "half": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hard of hearing": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "heap": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hearing aid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "heart attack": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "heaven": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "heavy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "helmet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hockey": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hold": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "holy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "homework": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "honest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "host": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hot dog": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hug": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hunt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hurricane": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hurt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "identify": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ill": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "increase": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "interpreter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "interrupt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "interview": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "israel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "january": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "jewish": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "joy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "july": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "k": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "kid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lady": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "last week": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "lawyer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "leader": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "leak": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "less": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "liability": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "library": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "m": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "magazine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "magic": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "manage": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "manager": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "me": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "melody": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "melt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "member": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "message": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "microphone": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "microscope": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "milk": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mind": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "monster": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mosquito": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "motor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mountain": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mouse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mouth": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "movie": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "murder": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "muscle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "museum": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mushroom": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mustache": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "n": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "next": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "night": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "normal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "november": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "numerous": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nun": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nut": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "o": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "objective": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "october": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "odor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "once": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "organize": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "out": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "overcome": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "overlook": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pack": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "page": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pain": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "painter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "paragraph": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "parallel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pause": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "peanut butter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pencil": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "perfume": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "phone": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "piano": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pick": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pie": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pilot": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pity": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "place": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "plant": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "plenty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "polar bear": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "policeman": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "poop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "popcorn": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "position": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pour": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "praise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "preach": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pressure": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pretty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "prevent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pride": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "principal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "principle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "promise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "proud": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "prove": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "public": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "q": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "quarter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "r": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rage": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rainbow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "receive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "recognize": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "refer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "referee": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "relate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "relationship": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "release": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rely": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "remote control": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "repeat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "replace": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "reputation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "request": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "resign": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "reveal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "robber": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "roof": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rope": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ruin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "s": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "safe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "salary": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "satisfy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "schedule": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sea": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "search": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "see": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "selfish": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "send": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sensitive": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sequence": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "serve": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "settle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sew": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shame": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sheep": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shelf": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shoot": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shower": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "silent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sing": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "skeleton": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "skunk": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sleepy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "smell": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "smooth": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "snack": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "snowman": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "soccer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "society": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "someday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sometimes": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "song": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "soul": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spanish": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "speak": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "speed": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "squeeze": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "staff": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stamp": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stand": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sticky": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "subway": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sue": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "suffer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "summon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sunshine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sure": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "suspend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sympathy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "t": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "take up": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tan": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "telescope": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ten": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "testify": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thankful": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "their": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "them": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "then": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thermometer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "they": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thick": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "thrill": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "throat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "through": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "title": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "toilet paper": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tolerate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tongue": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tonight": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "toothbrush": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "total": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "touch": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "towel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tradition": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tranquil": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "trip": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "trouble": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "true": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "truth": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "turtle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "type": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "under": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "united states": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "use": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "vacant": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "vampire": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "verb": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "visitor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "visualize": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "volleyball": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wall": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "warm": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "warn": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "waste": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "waterfall": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "watermelon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "weird": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "welcome": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "within": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wonder": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "workshop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "worry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "worthless": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "young": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "advanced": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "adverb": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "agenda": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ahead": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "alcohol": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "alphabet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "anatomy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "annoy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "anyway": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "article": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "asl": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "assume": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "attorney": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "audiologist": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "audiology": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "austria": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "author": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "available": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "aware": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "babysitter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "basic": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "battle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bike": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "binoculars": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "boast": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "boil": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bookstore": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bra": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "braid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "brain": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "breeze": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bribe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "bridge": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "brochure": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "burp": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "camel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "canoe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cards": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cheerleader": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "china": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "choke": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "collect": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "comma": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "commit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "company": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "compete": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "concentrate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "congratulations": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "contract": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "counselor": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "create": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "crocodile": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "crown": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cruel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "crush": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "cuba": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "culture": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "customer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "damage": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dancer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "debate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "debt": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "defeat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "deliver": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "democrat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "department": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "descend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "detach": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "determine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "dice": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "die": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "director": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "division": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "downstairs": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "drug": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "each": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "effort": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "elementary": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "else": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "emergency": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "engagement": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "evening": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "everyday": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "everything": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "exhibit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "expand": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "explode": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "express": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "eyeglasses": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fairy": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "farmer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "finance": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "flatter": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "flood": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "florida": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "forbid": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "fork": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "freeway": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "furniture": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gallaudet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gasoline": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gay": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "generation": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gift": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "gold": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "grab": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "grandma": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "grow up": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "habit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hanukkah": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hello": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "hop": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "horse": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "include": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "individual": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "innocent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "interpret": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "intersection": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "ireland": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "iron": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "journey": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "kangaroo": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "karate": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "laundry": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "legal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "let": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "librarian": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "license": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "loan": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "local": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "metal": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "midnight": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mine": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "minus": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mistake": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "mock": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "monthly": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "moose": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "narrow": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "necessary": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "newspaper": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "nickel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "northwest": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "not yet": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "or": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "oral": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "our": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "parachute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "part": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pay attention": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "peace": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "peel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "penalty": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "percent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "permit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "personality": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "philadelphia": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pickle": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "piece": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "player": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "precise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "priority": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "process": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "profit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "progress": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "promote": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "proper": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "prostitute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "purchase": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pure": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "pursue": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "quarrel": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rather": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "real": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "realize": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "recliner": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "recommend": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "regular": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "relax": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "reply": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "rescue": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "responsible": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "retreat": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "road": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "roar": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "salute": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sauce": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sausage": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "saw": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "several": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shave": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "shoulder": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sin": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "singer": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "skill": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "skip": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "slice": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sneeze": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "soldier": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "solve": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "something": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "somewhere": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spill": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spit": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spoon": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "spread": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "start": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stir": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stitch": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stretch": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "stuck": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sunrise": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "suppose": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "surrender": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sweden": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "sweep": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "swim": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "swing": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "talent": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "teeth": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "than": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "that": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "theater": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "this": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tiptoe": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "tobacco": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "torture": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "transform": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "turn": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "upstairs": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "vague": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "valley": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "weekly": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "whatever": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wish": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "wrench": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "zero": {
+      "n": 1,
+      "acc": 0.0
+    },
+    "drink": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "go": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "help": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "bed": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "bowling": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "tall": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "dark": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "man": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "room": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "because": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "country": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "daughter": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "doctor": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "dog": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "example": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "far": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "government": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "laugh": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "mother": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "no": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "point": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "thursday": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "appointment": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "bad": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "bird": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "delicious": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "different": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "fat": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "future": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "hot": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "join": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "language": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "orange": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "ready": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "son": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "study": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "sweet": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "tiger": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "upset": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "voice": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "white": {
+      "n": 2,
+      "acc": 0.5
+    },
+    "inform": {
+      "n": 2,
+      "acc": 1.0
+    },
+    "basketball": {
+      "n": 2,
+      "acc": 1.0
+    },
+    "improve": {
+      "n": 2,
+      "acc": 1.0
+    },
+    "later": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "family": {
+      "n": 2,
+      "acc": 1.0
+    },
+    "fault": {
+      "n": 2,
+      "acc": 1.0
+    },
+    "adult": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "beard": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "california": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "chat": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "cow": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "day": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "decorate": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "deer": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "develop": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "fast": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "football": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "glasses": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "guitar": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "halloween": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "hat": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "headache": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "list": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "measure": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "minute": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "near": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "new": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "onion": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "show": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "sky": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "soft": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "water": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "west": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "accept": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "box": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "boy": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "brown": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "cafeteria": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "card": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "cloud": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "come here": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "demand": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "dissolve": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "down": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "find": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "front": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "gather": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "hearing": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "her": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "high": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "idea": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "influence": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "king": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "learn": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "light": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "mirror": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "more": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "overwhelm": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "pants": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "paper": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "pillow": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "rough": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "salt": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "science": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "since": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "sister": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "smart": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "spray": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "sunday": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "sunset": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "tent": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "underwear": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "violin": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "wedding": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "attitude": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "august": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "autumn": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "bacon": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "bracelet": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "calculate": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "care": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "cemetery": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "chain": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "chair": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "character": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "christian": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "compare": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "complex": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "count": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "doll": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "drawer": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "drunk": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "elephant": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "fence": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "flower": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "forget": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "function": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "ghost": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "gossip": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "grandfather": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "grapes": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "house": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "inside": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "law": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "lead": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "lettuce": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "listen": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "love": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "math": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "mexico": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "mix": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "monkey": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "month": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "negative": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "nephew": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "not": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "paint": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "pig": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "pocket": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "popular": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "raccoon": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "rain": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "recent": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "scotland": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "shape": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "snake": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "south": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "stomach": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "story": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "struggle": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "stubborn": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "swallow": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "symbol": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "talk": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "tired": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "together": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "tomorrow": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "vacation": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "very": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "war": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "where": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "arrogant": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "attention": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "away": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "bedroom": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "bless": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "brag": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "breathe": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "build": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "building": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "cannot": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "chocolate": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "church": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "complain": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "curious": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "disagree": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "during": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "dusk": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "enter": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "establish": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "france": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "grow": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "hamburger": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "have": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "italy": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "label": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "left": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "lesbian": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "lunch": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "maybe": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "nothing": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "owl": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "peach": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "philosophy": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "proof": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "responsibility": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "scold": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "serious": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "socks": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "south america": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "square": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "sweetheart": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "switzerland": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "television": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "thing": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "try": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "weight": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "your": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "accomplish": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "adjective": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "all day": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "and": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "announce": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "arizona": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "background": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "baptize": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "bible": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "boyfriend": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "camera": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "clock": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "cross": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "date": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "dawn": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "decrease": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "deny": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "dining room": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "engine": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "england": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "eternity": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "faculty": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "firefighter": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "fool": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "from now on": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "hide": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "honey": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "i": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "kneel": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "lipstick": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "lord": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "number": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "ocean": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "octopus": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "opposite": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "p": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "pennsylvania": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "period": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "photographer": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "plate": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "precious": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "pregnant": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "priest": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "professor": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "quality": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "reduce": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "september": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "shampoo": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "sign language": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "sofa": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "standard": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "stupid": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "swimsuit": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "theme": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "tornado": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "trophy": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "tutor": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "u": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "v": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "worker": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "yourself": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "click": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "dumb": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "either": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "free": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "india": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "mature": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "skate": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "superman": {
+      "n": 1,
+      "acc": 1.0
+    },
+    "vice president": {
+      "n": 1,
+      "acc": 1.0
+    }
+  },
+  "common_mixups": [
+    "alone -> only (2)",
+    "argue -> quarrel (2)",
+    "deaf -> rubber (2)",
+    "snow -> angel (2)",
+    "tell -> voice (2)",
+    "a -> s (1)",
+    "a lot -> without (1)",
+    "abdomen -> disgust (1)",
+    "able -> potential (1)",
+    "about -> when (1)",
+    "above -> unique (1)",
+    "accent -> nose (1)",
+    "accident -> support (1)",
+    "accident -> near (1)",
+    "accountant -> author (1)"
+  ],
+  "exported": "trained on all clips",
+  "check": {
+    "input_sum": -246.09365844726562,
+    "first_probs": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}
